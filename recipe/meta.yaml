@@ -3,7 +3,7 @@
 
 package:
   name: r-scrutiny
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 06a24e1ff4e06e5657a98a91a2dad94177e16b7cf72fa49b29853b52e75f1973
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
